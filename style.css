@@ -49,9 +49,9 @@ h2 { font-size: 19px; font-weight: 400; margin: 6px 0 32px; letter-spacing: .06e
 .greeting-text { font-size: 15px; line-height: 2.1; margin-bottom: 44px; }
 .family { display: grid; gap: 10px; margin-bottom: 32px; }
 .family .row { display: flex; justify-content: center; align-items: baseline; gap: 6px; }
-.family .parents { color: var(--ink); }
-.family .rel { color: var(--muted); font-size: 13px; width: 32px; }
-.family .me { font-size: 17px; font-weight: 700; }
+.family .parents { color: var(--ink); white-space: nowrap; }
+.family .rel { color: var(--muted); font-size: 13px; white-space: nowrap; margin-right: 4px; }
+.family .me { font-size: 17px; font-weight: 700; white-space: nowrap; }
 
 .btn-outline, .btn-fill {
   display: block; width: 100%; max-width: 280px; margin: 10px auto 0;

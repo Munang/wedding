@@ -30,7 +30,7 @@
 
   // greeting & family
   $("greeting").innerHTML = W.greeting.map((l) => (l ? esc(l) : "&nbsp;")).join("<br>");
-  const famRow = (p) => `<div class="row"><span class="parents">${esc(p.father)} · ${esc(p.mother)}</span><span class="rel">의 ${esc(p.relation)}</span><span class="me">${esc(p.first)}</span></div>`;
+  const famRow = (p) => `<div class="row"><span class="parents">${esc(p.father)} · ${esc(p.mother)}</span><span class="rel">의 ${esc(p.relation)}</span><span class="me">${esc(p.name)}</span></div>`;
   $("family").innerHTML = famRow(W.groom) + famRow(W.bride);
 
   // contact modal

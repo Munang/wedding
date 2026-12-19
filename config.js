@@ -2,8 +2,8 @@
 //  청첩장 내용은 이 파일만 수정하면 됩니다.
 // ============================================================
 window.WEDDING = {
-  groom: { name: "이준수", first: "준수", phone: "010-0000-0000", father: "이동원", mother: "이란", relation: "장남" },
-  bride: { name: "강문영", first: "문영", phone: "010-0000-0000", father: "강희", mother: "이보영", relation: "장녀" },
+  groom: { name: "이준수", first: "준수", phone: "010-4376-7376", father: "이동원", mother: "이란", relation: "장남" },
+  bride: { name: "강문영", first: "문영", phone: "010-6613-1069", father: "강희", mother: "이보영", relation: "장녀" },
   // 고인이신 경우 이름 앞에 "故 "를 붙이세요. 예: "故 이동원"
 
   // 예식 일시 (24시간 표기)
@@ -40,14 +40,10 @@ window.WEDDING = {
 
   accounts: {
     groom: [
-      { role: "신랑", name: "이준수", bank: "OO은행", number: "000-0000-0000-00" },
-      { role: "신랑 아버지", name: "이동원", bank: "OO은행", number: "000-0000-0000-00" },
-      { role: "신랑 어머니", name: "이란", bank: "OO은행", number: "000-0000-0000-00" },
+      { role: "신랑", name: "이준수", bank: "신한은행", number: "110-4456-58286" },
     ],
     bride: [
-      { role: "신부", name: "강문영", bank: "OO은행", number: "000-0000-0000-00" },
-      { role: "신부 아버지", name: "강희", bank: "OO은행", number: "000-0000-0000-00" },
-      { role: "신부 어머니", name: "이보영", bank: "OO은행", number: "000-0000-0000-00" },
+      { role: "신부", name: "강문영", bank: "농협은행", number: "302-2172-0742-31" },
     ],
   },
 

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>이준수 ♥ 강문영 결혼합니다</title>
+<meta property="og:title" content="이준수 ♥ 강문영 결혼합니다">
+<meta property="og:description" content="저희 두 사람의 결혼식에 초대합니다.">
+<meta property="og:image" content="https://munang.github.io/wedding/images/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://munang.github.io/wedding/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+
+  <section class="cover">
+    <p class="cover-en fade" id="coverEn"></p>
+    <div class="cover-photo fade"><img id="mainPhoto" alt="메인 사진"></div>
+    <h1 class="cover-names fade" id="coverNames"></h1>
+    <p class="cover-date fade" id="coverDate"></p>
+    <p class="cover-venue fade" id="coverVenue"></p>
+    <div class="scroll-cue">scroll</div>
+  </section>
+
+  <section class="sec greeting">
+    <p class="label fade">INVITATION</p>
+    <h2 class="fade">초대합니다</h2>
+    <div class="greeting-text fade" id="greeting"></div>
+    <div class="family fade" id="family"></div>
+    <button class="btn-outline fade" id="btnContact">연락하기</button>
+  </section>
+
+  <section class="sec when">
+    <p class="label fade">WEDDING DAY</p>
+    <p class="when-date fade" id="whenDate"></p>
+    <div class="calendar fade" id="calendar"></div>
+    <div class="countdown fade" id="countdown"></div>
+    <p class="dday fade" id="dday"></p>
+  </section>
+
+  <section class="sec gallery-sec">
+    <p class="label fade">GALLERY</p>
+    <h2 class="fade">우리의 순간</h2>
+    <div class="gallery fade" id="gallery"></div>
+    <button class="btn-outline fade" id="btnMore">더 보기</button>
+  </section>
+
+  <section class="sec location">
+    <p class="label fade">LOCATION</p>
+    <h2 class="fade">오시는 길</h2>
+    <p class="venue-name fade" id="venueName"></p>
+    <p class="venue-addr fade" id="venueAddr"></p>
+    <div class="map fade"><iframe id="mapFrame" loading="lazy" title="지도"></iframe></div>
+    <div class="nav-btns fade">
+      <a id="navNaver" target="_blank" rel="noopener">네이버지도</a>
+      <a id="navKakao" target="_blank" rel="noopener">카카오맵</a>
+      <a id="navTmap">티맵</a>
+    </div>
+    <div class="transport fade" id="transport"></div>
+  </section>
+
+  <section class="sec account">
+    <p class="label fade">ACCOUNT</p>
+    <h2 class="fade">마음 전하실 곳</h2>
+    <p class="sub fade">참석이 어려우신 분들을 위해<br>계좌번호를 기재하였습니다.<br>너그러운 마음으로 양해 부탁드립니다.</p>
+    <div class="acc-group fade" id="accGroom"></div>
+    <div class="acc-group fade" id="accBride"></div>
+    <p class="notice fade" id="notice"></p>
+  </section>
+
+  <section class="sec rsvp" id="rsvpSec" hidden>
+    <p class="label fade">RSVP</p>
+    <h2 class="fade">참석 의사 전달</h2>
+    <p class="sub fade">축하의 마음으로 참석해주시는 분들을 위해<br>참석 여부를 미리 알려주시면 감사하겠습니다.</p>
+    <a class="btn-fill fade" id="rsvpBtn" target="_blank" rel="noopener">참석 의사 전달하기</a>
+  </section>
+
+  <section class="sec share">
+    <button class="btn-fill" id="btnShare">청첩장 공유하기</button>
+    <button class="btn-outline" id="btnCopyLink">링크 복사하기</button>
+  </section>
+
+  <footer>Thank you for celebrating with us</footer>
+</main>
+
+<button class="bgm-btn" id="bgmBtn" aria-label="배경음악" hidden>♪</button>
+<audio id="bgm" loop preload="none"></audio>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-close" id="lbClose" aria-label="닫기">×</button>
+  <button class="lb-prev" id="lbPrev" aria-label="이전">‹</button>
+  <img id="lbImg" alt="">
+  <button class="lb-next" id="lbNext" aria-label="다음">›</button>
+  <p class="lb-count" id="lbCount"></p>
+</div>
+
+<div class="modal" id="contactModal" hidden>
+  <div class="modal-box">
+    <button class="lb-close dark" data-close aria-label="닫기">×</button>
+    <h3>연락하기</h3>
+    <div id="contactList"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="config.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

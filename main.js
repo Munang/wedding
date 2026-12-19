@@ -88,11 +88,11 @@
   const V = W.venue;
   $("venueName").textContent = `${V.name} ${V.hall}`;
   $("venueAddr").innerHTML = `${esc(V.address)}<br><a href="tel:${tel(V.tel)}">${esc(V.tel)}</a>`;
-  $("mapFrame").src = `https://maps.google.com/maps?q=${V.lat},${V.lng}&z=16&hl=ko&output=embed`;
-  const q = encodeURIComponent(V.name);
-  $("navNaver").href = `https://map.naver.com/p/search/${encodeURIComponent(V.address)}`;
-  $("navKakao").href = `https://map.kakao.com/link/to/${q},${V.lat},${V.lng}`;
-  $("navTmap").href = `tmap://route?goalname=${q}&goalx=${V.lng}&goaly=${V.lat}`;
+  const q = encodeURIComponent(V.search || V.name);
+  $("mapFrame").src = `https://maps.google.com/maps?q=${encodeURIComponent(V.address.replace(/\s*B1$/, ""))}&z=16&hl=ko&output=embed`;
+  $("navNaver").href = `https://map.naver.com/p/search/${q}`;
+  $("navKakao").href = `https://map.kakao.com/link/search/${q}`;
+  $("navTmap").href = `tmap://search?name=${q}`;
   $("navTmap").onclick = () => setTimeout(() => { if (!document.hidden) toast("티맵 앱이 설치되어 있어야 합니다"); }, 1500);
   $("transport").innerHTML = W.transport.map((t) => `<div class="item"><h4>${esc(t.title)}</h4>${t.lines.map((l) => `<p>${esc(l)}</p>`).join("")}</div>`).join("");
 

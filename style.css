@@ -63,7 +63,7 @@ h2 { font-size: 19px; font-weight: 400; margin: 6px 0 32px; letter-spacing: .06e
 /* calendar */
 .when-date { font-size: 16px; margin: 12px 0 28px; }
 .calendar { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 20px 4px; }
-.calendar table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.calendar table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 14px; }
 .calendar th { font-weight: 400; color: var(--muted); padding-bottom: 10px; font-size: 12px; }
 .calendar td { padding: 7px 0; }
 .calendar .sun { color: #c96a6a; }
